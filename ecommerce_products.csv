@@ -1,0 +1,11 @@
+product_id,product_name,category,price
+1,Laptop,Electronics,60000
+2,Phone,Electronics,40000
+3,Headphones,Electronics,3000
+4,Shoes,Fashion,3500
+5,T-Shirt,Fashion,1200
+6,Watch,Accessories,5000
+7,Backpack,Accessories,2000
+8,Tablet,Electronics,25000
+9,Camera,Electronics,45000
+10,Sunglasses,Accessories,1500
